@@ -78,7 +78,7 @@ yarn-error.log
 /ios/PSGDC/GoogleService-Info.plist
 /ios/build/*
 android/app/google-services.json
-.env
 android/app/FEMTECHIT_SIGN_KEY.jks
 android/app/debug.keystore
 android/app/src/main/AndroidManifest.xml
+config.bat
